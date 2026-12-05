@@ -117,6 +117,7 @@
 | `Readme.md` | 利用者向けガイド＋更新履歴 |
 | `.github/workflows/deploy.yml` | GitHub Pages デプロイ＋`config.js` 生成 |
 | `cloudflare-worker/index.js`, `wrangler.toml` | Claude API プロキシ |
+| `apps-script/backup.gs` | スプレッドシートの月次バックアップ（Apps Script。スプレッドシートに手動で貼り付けて設置、Pages には配信しない）。手順は `Readme.md` |
 
 ### js/（ES Modules、`app.js` がエントリ）
 

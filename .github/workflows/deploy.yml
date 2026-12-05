@@ -37,6 +37,7 @@ jobs:
             --exclude='.gitignore' \
             --exclude='_deploy' \
             --exclude='cloudflare-worker' \
+            --exclude='apps-script' \
             --exclude='config.js' \
             --exclude='config.example.js' \
             . _deploy/
